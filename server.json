@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YuntuAGI/boluo-ai-avatar",
+  "title": "BOLUO AI Avatar · 菠萝数字人口播",
+  "description": "Create talking avatar videos from text or audio and track jobs. Requires a paid plan and credits.",
+  "version": "1.0.0",
+  "websiteUrl": "https://boluoagi.com/en/avatar-mcp",
+  "repository": {
+    "url": "https://github.com/YuntuAGI/BOLUO-AI-Avatar-MCP",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://boluoagi.com/mcp"
+    }
+  ]
+}
