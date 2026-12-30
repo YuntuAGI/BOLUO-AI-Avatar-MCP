@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boluo": {
+      "type": "streamableHttp",
+      "url": "https://boluoagi.com/mcp"
+    }
+  }
+}

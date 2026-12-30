@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "boluo": {
+      "type": "http",
+      "url": "https://boluoagi.com/mcp"
+    }
+  }
+}
